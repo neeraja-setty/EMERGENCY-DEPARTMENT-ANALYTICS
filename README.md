@@ -28,3 +28,11 @@ Develop data-driven recommendations to improve patient flow and resource allocat
 
 ## 4. Interactive Dashboard
 Develop a Power BI dashboard to visualize healthcare KPIs and operational insights.
+
+## 5. Preliminary SQL Results
+
+- Total visits analyzed: 16,025
+- Average waiting time: 36.03 minutes
+- Average visit duration: 298.61 minutes
+
+Note: These are unweighted sample results, not national estimates.
