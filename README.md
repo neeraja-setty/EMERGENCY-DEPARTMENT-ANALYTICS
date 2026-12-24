@@ -11,6 +11,11 @@ Analyze emergency department performance to improve patient flow, resource utili
 - Identify duplicates and missing values.
 - Standardize date and time formats.
 - Validate data accuracy and consistency.
+- - Selected 12 relevant analytical variables.
+- Replaced WAITTIME codes (-9, -7) with null.
+- Replaced LOV code (-9) with null.
+- Retained all visit records and survey weights.
+- Used Excel Power Query for data cleaning and transformation.
 
 ## 2. Advanced SQL Analysis
 - Analyze patient waiting times.
