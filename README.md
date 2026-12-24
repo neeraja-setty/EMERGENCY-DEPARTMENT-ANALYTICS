@@ -36,3 +36,22 @@ Develop a Power BI dashboard to visualize healthcare KPIs and operational insigh
 - Average visit duration: 298.61 minutes
 
 Note: These are unweighted sample results, not national estimates.
+## Power BI Dashboard
+
+[View Dashboard PDF](./dashboard/)
+
+## Key Findings
+
+- Total sample visits: 16,025
+- Average wait time: 36.03 minutes
+- Average visit duration: 298.61 minutes
+
+## Recommendations
+
+- Investigate peak-demand periods.
+- Evaluate patient flow and staffing needs.
+- Monitor waiting times regularly.
+
+## Limitations
+
+Results represent unweighted sample statistics, not national estimates.
